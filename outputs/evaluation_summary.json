@@ -1,0 +1,101 @@
+{
+  "benchmark_metadata": {
+    "num_documents": 6,
+    "document_names": [
+      "chuong_trinh_dao_tao_ai.pdf",
+      "hoat_dong_cau_lac_bo.docx",
+      "huong_dan_dang_ky_hoc_phan.txt",
+      "international_exchange_program.txt",
+      "quy_dinh_hoc_bong.docx",
+      "quy_dinh_thu_vien.pdf"
+    ],
+    "num_evidence_units": 55,
+    "total_questions": 60,
+    "dev_questions": 20,
+    "held_out_questions": 40,
+    "answerable_questions": 50,
+    "out_of_scope_questions": 10,
+    "mrr_max_depth": 5,
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_dimension": 384,
+    "max_seq_length": 128,
+    "latency_methodology": "Mô hình MiniLM được warm-up trước khi đo; query_embed_latency_ms đo 1 lần không cache cho mỗi câu hỏi, search_latency_ms đo riêng cho từng cấu hình FAISS/TF-IDF, và total_latency_ms là tổng hai thành phần."
+  },
+  "selected_configuration": {
+    "selected_config_id": "Config D",
+    "chunk_size": 120,
+    "chunk_overlap": 30,
+    "num_chunks": 64,
+    "max_chunk_tokens": 122,
+    "top_k": 5,
+    "similarity_threshold": 0.35,
+    "selection_split": "dev",
+    "selection_rationale": "Chọn Config D (chunk_size=120, chunk_overlap=30) dựa trên tập development theo thứ tự ưu tiên: Recall@5=0.9118, MRR@5=0.8039, Recall@3=0.9118, độ trễ trung bình=23.00 ms. Ngưỡng tương đồng 0.35 được chọn từ dev với tỷ lệ chấp nhận câu trả lời được 100.00% và tỷ lệ từ chối ngoài phạm vi 0.00%.",
+    "dev_metrics": {
+      "recall_at_1": 0.6764705882352942,
+      "recall_at_3": 0.9117647058823529,
+      "recall_at_5": 0.9117647058823529,
+      "mrr": 0.803921568627451,
+      "mean_latency_ms": 22.995484999955806,
+      "median_latency_ms": 22.987649999777204,
+      "answerable_acceptance_rate": 1.0,
+      "oos_rejection_rate": 0.0
+    }
+  },
+  "held_out_results": {
+    "semantic_faiss": {
+      "count": 33,
+      "recall_at_1": 0.6363636363636364,
+      "recall_at_3": 0.9090909090909091,
+      "recall_at_5": 0.9393939393939394,
+      "hit_rate_at_1": 0.6666666666666666,
+      "hit_rate_at_3": 0.9393939393939394,
+      "hit_rate_at_5": 0.9696969696969697,
+      "mrr": 0.7752525252525253,
+      "mean_latency_ms": 22.62651500004722,
+      "median_latency_ms": 22.401499998522922,
+      "num_chunks": 64,
+      "threshold": 0.35,
+      "answerable_acceptance_rate": 1.0,
+      "answerable_false_rejection_rate": 0.0,
+      "oos_rejection_rate": 0.0,
+      "oos_false_acceptance_rate": 1.0,
+      "operational_recall_at_5": 0.9393939393939394
+    },
+    "lexical_tfidf": {
+      "count": 33,
+      "recall_at_1": 0.6666666666666666,
+      "recall_at_3": 0.7575757575757576,
+      "recall_at_5": 0.8181818181818182,
+      "hit_rate_at_1": 0.696969696969697,
+      "hit_rate_at_3": 0.7575757575757576,
+      "hit_rate_at_5": 0.8181818181818182,
+      "mrr": 0.740909090909091,
+      "mean_latency_ms": 0.901797499955137,
+      "median_latency_ms": 0.865699999849312,
+      "num_chunks": 64,
+      "index_build_time_ms": 41.29
+    }
+  },
+  "outputs": {
+    "evaluation_results_csv": "outputs/evaluation_results.csv",
+    "evaluation_summary_json": "outputs/evaluation_summary.json",
+    "configuration_comparison_csv": "outputs/configuration_comparison.csv",
+    "category_metrics_csv": "outputs/category_metrics.csv",
+    "threshold_analysis_csv": "outputs/threshold_analysis.csv",
+    "selected_config_json": "outputs/selected_config.json",
+    "plots": [
+      "outputs/plots/01_recall_comparison.html",
+      "outputs/plots/02_mrr_comparison.html",
+      "outputs/plots/03_semantic_vs_lexical.html",
+      "outputs/plots/04_category_performance.html",
+      "outputs/plots/05_threshold_analysis.html",
+      "outputs/plots/06_query_latency.html"
+    ]
+  },
+  "limitations": [
+    "Bộ benchmark gồm 6 tài liệu giả lập và 60 câu hỏi tổng hợp, không đại diện đầy đủ cho dữ liệu thực tế quy mô lớn.",
+    "Recall@k và MRR chỉ đo chất lượng truy xuất đoạn văn bản, không đồng nghĩa với độ chính xác câu trả lời của Gemini.",
+    "Ngưỡng cosine similarity đơn lẻ không thể nhận diện chắc chắn mọi câu hỏi ngoài phạm vi khi câu hỏi chứa từ khóa gần miền tài liệu."
+  ]
+}

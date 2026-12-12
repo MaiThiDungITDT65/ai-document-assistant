@@ -1,0 +1,870 @@
+[
+  {
+    "question_id": "Q01",
+    "question": "Sinh viên đại học được phép mượn tối đa bao nhiêu cuốn sách về nhà và trong thời hạn mấy ngày?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_2bbf217f646e"
+    ],
+    "relevant_evidence_ids": [
+      "LIB_E04"
+    ],
+    "expected_answer": "Tối đa 5 cuốn sách giáo trình/tham khảo trong 14 ngày.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q02",
+    "question": "Học bổng Khuyến khích học tập loại Giỏi yêu cầu GPA và điểm rèn luyện tối thiểu bao nhiêu?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_7461829f93f2"
+    ],
+    "relevant_evidence_ids": [
+      "SCH_E03"
+    ],
+    "expected_answer": "GPA từ 3.40 đến 3.69 và điểm rèn luyện từ 85 trở lên (mức 80% học phí).",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q03",
+    "question": "Trong học kỳ hè, sinh viên được đăng ký tối đa bao nhiêu tín chỉ?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_1d90819b3145"
+    ],
+    "relevant_evidence_ids": [
+      "REG_E05"
+    ],
+    "expected_answer": "Tối đa 8 tín chỉ trong học kỳ hè.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q04",
+    "question": "Để tốt nghiệp ngành Trí tuệ nhân tạo ở MTTU, sinh viên cần tích lũy ít nhất bao nhiêu tín chỉ?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_b46ec49e2fe7"
+    ],
+    "relevant_evidence_ids": [
+      "AI_E01"
+    ],
+    "expected_answer": "Tối thiểu 132 tín chỉ trong 4 năm (8 học kỳ chính).",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q05",
+    "question": "Câu lạc bộ AI và Khoa học dữ liệu sinh hoạt vào thời gian nào và tại phòng học nào?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_3ebba9cbd4fa"
+    ],
+    "relevant_evidence_ids": [
+      "CLUB_E02"
+    ],
+    "expected_answer": "Chiều Thứ Bảy 14:00–16:30 tại phòng B204.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q06",
+    "question": "Hạn nộp hồ sơ xét học bổng học kỳ 1 là ngày giờ nào?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_7461829f93f2"
+    ],
+    "relevant_evidence_ids": [
+      "SCH_E07"
+    ],
+    "expected_answer": "Chậm nhất 17:00 ngày 15 tháng 10 đối với học kỳ 1.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q07",
+    "question": "Nếu tôi muốn mượn phòng họp nhóm ở thư viện thì cần đặt lịch trước bao lâu và ngồi tối đa mấy tiếng?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_2bbf217f646e"
+    ],
+    "relevant_evidence_ids": [
+      "LIB_E08"
+    ],
+    "expected_answer": "Đặt trực tuyến trước tối thiểu 24 giờ và sử dụng tối đa 3 giờ mỗi ngày (nhóm 3–8 người).",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q08",
+    "question": "Sinh viên rút môn học ở tuần thứ ba có được lấy lại tiền học phí không và điểm trên bảng điểm ghi thế nào?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_1d90819b3145"
+    ],
+    "relevant_evidence_ids": [
+      "REG_E08"
+    ],
+    "expected_answer": "Không được hoàn học phí; học phần được ghi nhận điểm W (không tính vào GPA).",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q09",
+    "question": "Muốn đăng ký môn Học máy cơ bản IT3102 thì phải qua những môn nền tảng nào trước?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_b46ec49e2fe7"
+    ],
+    "relevant_evidence_ids": [
+      "AI_E02"
+    ],
+    "expected_answer": "Cần hoàn thành đạt Cấu trúc dữ liệu và Giải thuật, Xác suất thống kê và Đại số tuyến tính.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q10",
+    "question": "Thành viên tham gia câu lạc bộ đều đặn có được cộng thêm điểm rèn luyện không?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_3ebba9cbd4fa"
+    ],
+    "relevant_evidence_ids": [
+      "CLUB_E06"
+    ],
+    "expected_answer": "Tham gia tối thiểu 75% số buổi và hoàn thành nhiệm vụ được cộng 5 điểm rèn luyện/học kỳ/CLB (tối đa 10 điểm).",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q11",
+    "question": "Khoản hỗ trợ tài chính cho sinh viên có hoàn cảnh khó khăn là bao nhiêu tiền mỗi kỳ?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_7461829f93f2"
+    ],
+    "relevant_evidence_ids": [
+      "SCH_E06"
+    ],
+    "expected_answer": "Học bổng Vượt khó đồng hành hỗ trợ 6.000.000 đồng mỗi học kỳ (GPA >= 2.50, rèn luyện >= 70).",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q12",
+    "question": "Chương trình trao đổi sinh viên quốc tế yêu cầu điểm IELTS tối thiểu bao nhiêu để học bằng tiếng Anh?",
+    "category": "cross_language",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_806e8b10cbd2"
+    ],
+    "relevant_evidence_ids": [
+      "EXCH_E03"
+    ],
+    "expected_answer": "Minimum IELTS 6.5 overall (no band below 5.5) or TOEFL iBT 85.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q13",
+    "question": "Khi đi trao đổi ở trường đối tác nước ngoài thì sinh viên đóng học phí ở trường nào?",
+    "category": "cross_language",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_806e8b10cbd2"
+    ],
+    "relevant_evidence_ids": [
+      "EXCH_E07"
+    ],
+    "expected_answer": "Pay regular tuition at MTTU and receive a full tuition waiver at the host university.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q14",
+    "question": "What is the overdue book fine per day at the MTTU library?",
+    "category": "cross_language",
+    "language": "en",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_2bbf217f646e"
+    ],
+    "relevant_evidence_ids": [
+      "LIB_E07"
+    ],
+    "expected_answer": "5,000 VND per overdue book per day; borrowing is suspended if overdue > 15 days or unpaid fines > 100,000 VND.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q15",
+    "question": "Sinh viên đại học có thể gia hạn sách tối đa mấy lần và điều kiện để không bị khóa quyền mượn sách là gì?",
+    "category": "multi_evidence",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_2bbf217f646e"
+    ],
+    "relevant_evidence_ids": [
+      "LIB_E06",
+      "LIB_E07"
+    ],
+    "expected_answer": "Gia hạn tối đa 2 lần (mỗi lần 7 ngày nếu chưa quá hạn và chưa có người đặt trước); tránh để sách quá hạn trên 15 ngày hoặc nợ phí phạt vượt 100.000 đồng.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q16",
+    "question": "Điều kiện GPA và chứng chỉ ngoại ngữ đầu ra đối với sinh viên muốn làm Khóa luận tốt nghiệp ngành AI là gì?",
+    "category": "multi_evidence",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_b46ec49e2fe7"
+    ],
+    "relevant_evidence_ids": [
+      "AI_E07",
+      "AI_E08"
+    ],
+    "expected_answer": "Cần GPA tích lũy >= 2.80 và ít nhất 105 tín chỉ để làm Khóa luận; đồng thời đạt chuẩn đầu ra tiếng Anh tối thiểu IELTS 6.0.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q17",
+    "question": "Sinh viên đi trao đổi vào học kỳ mùa Thu phải nộp hồ sơ trước ngày nào và cần mua bảo hiểm y tế mức tối thiểu bao nhiêu?",
+    "category": "multi_evidence",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_806e8b10cbd2"
+    ],
+    "relevant_evidence_ids": [
+      "EXCH_E05",
+      "EXCH_E09"
+    ],
+    "expected_answer": "Hạn nộp kỳ mùa Thu là March 20; mức bảo hiểm y tế & sơ tán tối thiểu $50,000 USD.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q18",
+    "question": "Tiền thuê phòng ký túc xá sinh viên mỗi tháng tại cơ sở chính của MTTU là bao nhiêu?",
+    "category": "out_of_scope",
+    "language": "vi",
+    "answerable": false,
+    "relevant_document_ids": [],
+    "relevant_evidence_ids": [],
+    "expected_answer": "Không có thông tin về giá phòng ký túc xá trong bộ tài liệu.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q19",
+    "question": "Lệ phí cấp lại thẻ sinh viên bị mất tại phòng Công tác Sinh viên là bao nhiêu tiền?",
+    "category": "out_of_scope",
+    "language": "vi",
+    "answerable": false,
+    "relevant_document_ids": [],
+    "relevant_evidence_ids": [],
+    "expected_answer": "Bộ tài liệu không đề cập lệ phí cấp lại thẻ sinh viên.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q20",
+    "question": "Mức học phí thu cho mỗi tín chỉ của ngành Trí tuệ nhân tạo hiện nay là bao nhiêu đồng?",
+    "category": "out_of_scope",
+    "language": "vi",
+    "answerable": false,
+    "relevant_document_ids": [],
+    "relevant_evidence_ids": [],
+    "expected_answer": "Tài liệu không nêu đơn giá học phí theo tín chỉ.",
+    "split": "dev"
+  },
+  {
+    "question_id": "Q21",
+    "question": "Trong hai tuần cao điểm thi cuối kỳ, phòng tự học tầng 3 của thư viện mở đến mấy giờ tối?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_2bbf217f646e"
+    ],
+    "relevant_evidence_ids": [
+      "LIB_E03"
+    ],
+    "expected_answer": "Mở cửa kéo dài đến 23:00 hằng ngày (xuất trình thẻ sau 21:00).",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q22",
+    "question": "Học viên cao học và nghiên cứu sinh được mượn tối đa bao nhiêu cuốn sách và trong bao nhiêu ngày?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_2bbf217f646e"
+    ],
+    "relevant_evidence_ids": [
+      "LIB_E05"
+    ],
+    "expected_answer": "Tối đa 8 cuốn sách trong thời hạn 21 ngày.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q23",
+    "question": "Nếu làm mất sách thư viện mà không mua được sách thay thế thì phải bồi thường theo tỷ lệ nào?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_2bbf217f646e"
+    ],
+    "relevant_evidence_ids": [
+      "LIB_E09"
+    ],
+    "expected_answer": "Bồi thường 150% giá bìa cộng 30.000 đồng phí xử lý kỹ thuật và dán nhãn lại.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q24",
+    "question": "Mức học bổng Tài năng Nghiên cứu khoa học cố định là bao nhiêu tiền một năm học?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_7461829f93f2"
+    ],
+    "relevant_evidence_ids": [
+      "SCH_E05"
+    ],
+    "expected_answer": "12.000.000 đồng mỗi năm học, kèm thư giới thiệu của giảng viên hướng dẫn.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q25",
+    "question": "Học bổng Khuyến khích học tập loại Xuất sắc gồm những quyền lợi tài chính nào?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_7461829f93f2"
+    ],
+    "relevant_evidence_ids": [
+      "SCH_E04"
+    ],
+    "expected_answer": "100% học phí học kỳ tiêu chuẩn kèm 2.000.000 đồng phụ cấp tài liệu học tập (GPA >= 3.70, rèn luyện >= 90).",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q26",
+    "question": "Sinh viên đang bị cảnh báo học vụ mức 1 hoặc mức 2 bị giới hạn đăng ký tối đa bao nhiêu tín chỉ?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_1d90819b3145"
+    ],
+    "relevant_evidence_ids": [
+      "REG_E04"
+    ],
+    "expected_answer": "Tối đa 14 tín chỉ trong học kỳ kế tiếp.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q27",
+    "question": "Một lớp học phần lý thuyết đại trà và môn chuyên ngành hẹp năm tư cần tối thiểu bao nhiêu sinh viên để được mở lớp?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_1d90819b3145"
+    ],
+    "relevant_evidence_ids": [
+      "REG_E06"
+    ],
+    "expected_answer": "Lớp lý thuyết tối thiểu 20 sinh viên; chuyên ngành hẹp năm tư tối thiểu 12 sinh viên.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q28",
+    "question": "Mỗi sinh viên năm 3 và năm 4 ngành AI được cấp hạn mức bao nhiêu giờ GPU mỗi tháng tại Phòng Lab AI?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_b46ec49e2fe7"
+    ],
+    "relevant_evidence_ids": [
+      "AI_E04"
+    ],
+    "expected_answer": "40 giờ GPU mỗi tháng cho mỗi sinh viên.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q29",
+    "question": "Kỳ Thực tập doanh nghiệp ở học kỳ thứ 7 ngành Trí tuệ nhân tạo kéo dài tối thiểu bao nhiêu tuần?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_b46ec49e2fe7"
+    ],
+    "relevant_evidence_ids": [
+      "AI_E06"
+    ],
+    "expected_answer": "Tối thiểu 10 tuần làm việc toàn thời gian.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q30",
+    "question": "Để thành lập một câu lạc bộ sinh viên mới, cần tối thiểu bao nhiêu sinh viên sáng lập và nộp đề án trước bao lâu?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_3ebba9cbd4fa"
+    ],
+    "relevant_evidence_ids": [
+      "CLUB_E01"
+    ],
+    "expected_answer": "Tối thiểu 15 sinh viên sáng lập, 1 cố vấn, nộp đề án trước ít nhất 30 ngày.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q31",
+    "question": "Hội phí sinh hoạt câu lạc bộ được phép thu tối đa bao nhiêu tiền mỗi học kỳ?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_3ebba9cbd4fa"
+    ],
+    "relevant_evidence_ids": [
+      "CLUB_E05"
+    ],
+    "expected_answer": "Không vượt quá 100.000 đồng mỗi học kỳ cho một thành viên.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q32",
+    "question": "Nhà trường tài trợ tối đa bao nhiêu tiền cho một sự kiện cấp trường do câu lạc bộ tổ chức?",
+    "category": "direct_factual",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_3ebba9cbd4fa"
+    ],
+    "relevant_evidence_ids": [
+      "CLUB_E07"
+    ],
+    "expected_answer": "Tối đa 8.000.000 đồng/sự kiện khi nộp kế hoạch và dự toán trước tối thiểu 21 ngày.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q33",
+    "question": "Cuối tuần vào Thứ Bảy và Chủ nhật thì thư viện trung tâm làm việc theo khung giờ nào?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_2bbf217f646e"
+    ],
+    "relevant_evidence_ids": [
+      "LIB_E02"
+    ],
+    "expected_answer": "Thứ Bảy mở 08:00–17:00; đóng cửa vào Chủ nhật và ngày lễ.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q34",
+    "question": "Khi ở nhà bên ngoài khuôn viên trường, sinh viên làm sao để đọc tạp chí điện tử của thư viện?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_2bbf217f646e"
+    ],
+    "relevant_evidence_ids": [
+      "LIB_E10"
+    ],
+    "expected_answer": "Truy cập kho bài báo điện tử và giáo trình số từ bên ngoài qua tài khoản VPN sinh viên MTTU.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q35",
+    "question": "Sinh viên bị rớt một môn hoặc chưa đủ 15 tín chỉ trong kỳ có đủ điều kiện xét học bổng Khuyến khích học tập không?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_7461829f93f2"
+    ],
+    "relevant_evidence_ids": [
+      "SCH_E01"
+    ],
+    "expected_answer": "Không; phải hoàn thành tối thiểu 15 tín chỉ tính điểm, không có điểm F hay thi lại và không bị kỷ luật từ mức khiển trách.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q36",
+    "question": "Nếu thấy danh sách học bổng dự kiến chưa chính xác thì sinh viên có mấy ngày để gửi đơn xem xét lại?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_7461829f93f2"
+    ],
+    "relevant_evidence_ids": [
+      "SCH_E08"
+    ],
+    "expected_answer": "Trong vòng 5 ngày làm việc kể từ ngày công bố danh sách dự kiến.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q37",
+    "question": "Có được nhận cùng lúc học bổng Xuất sắc và học bổng Tài năng nghiên cứu trong một học kỳ không?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_7461829f93f2"
+    ],
+    "relevant_evidence_ids": [
+      "SCH_E09"
+    ],
+    "expected_answer": "Không; mỗi sinh viên chỉ được nhận một loại học bổng cấp trường có giá trị cao nhất trong cùng học kỳ.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q38",
+    "question": "Những ai được ưu tiên chọn lớp ở đợt đăng ký đầu tiên và khi nào sinh viên có thể đổi nhóm lớp hoặc hủy môn không mất tiền?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_1d90819b3145"
+    ],
+    "relevant_evidence_ids": [
+      "REG_E01"
+    ],
+    "expected_answer": "Đợt 1 ưu tiên sinh viên năm cuối sắp tốt nghiệp và sinh viên chương trình trao đổi học thuật.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q39",
+    "question": "Nếu đóng học phí trễ hơn 30 ngày so với hạn chót thì kết quả đăng ký môn học sẽ bị xử lý ra sao?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_1d90819b3145"
+    ],
+    "relevant_evidence_ids": [
+      "REG_E09"
+    ],
+    "expected_answer": "Trễ 10–30 ngày chịu phí 2%/tháng; quá 30 ngày không có đơn gia hạn sẽ bị hủy kết quả đăng ký học phần.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q40",
+    "question": "Điểm tổng kết các môn chuyên ngành AI được chia tỷ trọng như thế nào giữa quá trình, giữa kỳ và cuối kỳ?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_b46ec49e2fe7"
+    ],
+    "relevant_evidence_ids": [
+      "AI_E05"
+    ],
+    "expected_answer": "20% chuyên cần/bài tập, 30% giữa kỳ/dự án nhóm, 50% cuối kỳ.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q41",
+    "question": "Ban tổ chức sự kiện CLB dự kiến có khoảng 150 sinh viên tham dự ngoài trời cần chuẩn bị thêm yêu cầu bắt buộc gì?",
+    "category": "paraphrased",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_3ebba9cbd4fa"
+    ],
+    "relevant_evidence_ids": [
+      "CLUB_E08"
+    ],
+    "expected_answer": "Phải có phương án đảm bảo an ninh trật tự, sơ tán và đầu mối hỗ trợ y tế được duyệt trước.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q42",
+    "question": "Sinh viên muốn đi trao đổi học thuật ở Nhật Bản hoặc Hàn Quốc bằng tiếng bản địa cần chứng chỉ ngoại ngữ nào?",
+    "category": "cross_language",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_806e8b10cbd2"
+    ],
+    "relevant_evidence_ids": [
+      "EXCH_E04"
+    ],
+    "expected_answer": "JLPT N2 for Japanese-taught programs; TOPIK Level 4 for Korean-taught programs.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q43",
+    "question": "Học bổng hỗ trợ đi lại (Mobility Grant) của MTTU trị giá bao nhiêu đô la Mỹ mỗi học kỳ và trao cho nhóm nào?",
+    "category": "cross_language",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_806e8b10cbd2"
+    ],
+    "relevant_evidence_ids": [
+      "EXCH_E08"
+    ],
+    "expected_answer": "$1,500 USD per semester awarded to the top 10 percent of nominated applicants.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q44",
+    "question": "Sau khi kết thúc chương trình trao đổi và trở về Việt Nam, sinh viên phải nộp báo cáo trong vòng bao nhiêu ngày?",
+    "category": "cross_language",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_806e8b10cbd2"
+    ],
+    "relevant_evidence_ids": [
+      "EXCH_E11"
+    ],
+    "expected_answer": "Within 14 days of returning to Vietnam (official host transcript and 3-page Exchange Reflection Report).",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q45",
+    "question": "How many credits must an undergraduate exchange student take per semester abroad, and what document must be approved beforehand?",
+    "category": "cross_language",
+    "language": "en",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_806e8b10cbd2"
+    ],
+    "relevant_evidence_ids": [
+      "EXCH_E10"
+    ],
+    "expected_answer": "At least 12 host-university credits per semester and a pre-approved Learning Agreement.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q46",
+    "question": "What is the minimum GPA and credit requirement for the Merit Scholarship Fair (Khá) tier at MTTU?",
+    "category": "cross_language",
+    "language": "en",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_7461829f93f2"
+    ],
+    "relevant_evidence_ids": [
+      "SCH_E02"
+    ],
+    "expected_answer": "GPA 3.00 to 3.39 and conduct score >= 75 (50% tuition coverage).",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q47",
+    "question": "How many student clubs can an MTTU student officially join in a single semester, and when does the Robotics Club meet?",
+    "category": "cross_language",
+    "language": "en",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_3ebba9cbd4fa"
+    ],
+    "relevant_evidence_ids": [
+      "CLUB_E04"
+    ],
+    "expected_answer": "A student may officially join at most 2 clubs per semester.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q48",
+    "question": "What happens if a student drops a course within the first two weeks of the semester at MTTU?",
+    "category": "cross_language",
+    "language": "en",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_1d90819b3145"
+    ],
+    "relevant_evidence_ids": [
+      "REG_E07"
+    ],
+    "expected_answer": "The course is not recorded on the transcript and 100% of its tuition is refunded.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q49",
+    "question": "Khi muốn rút môn học trong 2 tuần đầu (Đợt 3) thì thuộc đợt đăng ký nào và có được hoàn lại học phí không?",
+    "category": "multi_evidence",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_1d90819b3145"
+    ],
+    "relevant_evidence_ids": [
+      "REG_E02",
+      "REG_E07"
+    ],
+    "expected_answer": "Thuộc Đợt 3 (Điều chỉnh và rút học phần trong 2 tuần đầu) và được hoàn 100% học phí môn đã rút.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q50",
+    "question": "Môn Học máy cơ bản IT3102 đòi hỏi những môn tiên quyết nào và bản thân nó là điều kiện bắt buộc cho các môn chuyên sâu nào sau này?",
+    "category": "multi_evidence",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_b46ec49e2fe7"
+    ],
+    "relevant_evidence_ids": [
+      "AI_E02",
+      "AI_E03"
+    ],
+    "expected_answer": "IT3102 đòi hỏi Cấu trúc dữ liệu & Giải thuật, Xác suất thống kê, Đại số tuyến tính; và là tiên quyết cho Học sâu (AI4101), Xử lý ngôn ngữ tự nhiên (AI4203) và Thị giác máy tính nâng cao (AI4205).",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q51",
+    "question": "Sinh viên muốn tham gia CLB Robotics cần biết lịch sinh hoạt ra sao và giới hạn tham gia tối đa mấy CLB trong học kỳ?",
+    "category": "multi_evidence",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_3ebba9cbd4fa"
+    ],
+    "relevant_evidence_ids": [
+      "CLUB_E03",
+      "CLUB_E04"
+    ],
+    "expected_answer": "CLB Robotics sinh hoạt sáng Chủ nhật 08:30–11:30 tại Xưởng Cơ điện tử; mỗi sinh viên tham gia tối đa 2 CLB/học kỳ.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q52",
+    "question": "Điều kiện số tín chỉ, GPA tối thiểu và giấy tờ cần nộp để đăng ký chương trình trao đổi quốc tế gồm những gì?",
+    "category": "multi_evidence",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_806e8b10cbd2"
+    ],
+    "relevant_evidence_ids": [
+      "EXCH_E02",
+      "EXCH_E06"
+    ],
+    "expected_answer": "Hoàn thành ít nhất 2 học kỳ (>= 30 tín chỉ), GPA >= 3.10/4.00, không bị cảnh báo/kỷ luật; hồ sơ gồm bảng điểm, chứng chỉ ngoại ngữ, bài luận 500 từ, 2 thư giới thiệu và giấy đồng ý phụ huynh nếu dưới 20 tuổi.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q53",
+    "question": "Sinh viên bậc đại học cần biết giờ mở cửa ngày thường của thư viện và không được cho ai mượn thẻ thư viện ra sao?",
+    "category": "multi_evidence",
+    "language": "vi",
+    "answerable": true,
+    "relevant_document_ids": [
+      "doc_2bbf217f646e"
+    ],
+    "relevant_evidence_ids": [
+      "LIB_E01",
+      "LIB_E02"
+    ],
+    "expected_answer": "Không cho người khác mượn thẻ giao dịch; thư viện mở 07:30–21:00 Thứ Hai–Thứ Sáu và 08:00–17:00 Thứ Bảy.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q54",
+    "question": "Giá vé gửi xe máy theo tháng tại hầm gửi xe sinh viên của trường MTTU là bao nhiêu?",
+    "category": "out_of_scope",
+    "language": "vi",
+    "answerable": false,
+    "relevant_document_ids": [],
+    "relevant_evidence_ids": [],
+    "expected_answer": "Không có thông tin về vé gửi xe trong bộ tài liệu.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q55",
+    "question": "Mức đóng Bảo hiểm y tế (BHYT) bắt buộc cho sinh viên trong nước mỗi năm học là bao nhiêu tiền?",
+    "category": "out_of_scope",
+    "language": "vi",
+    "answerable": false,
+    "relevant_document_ids": [],
+    "relevant_evidence_ids": [],
+    "expected_answer": "Tài liệu chỉ đề cập bảo hiểm khi đi trao đổi quốc tế, không có mức đóng BHYT trong nước.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q56",
+    "question": "Lịch nghỉ Tết Nguyên đán chính thức của sinh viên trường Đại học Kỹ thuật Minh Trí kéo dài bao nhiêu ngày?",
+    "category": "out_of_scope",
+    "language": "vi",
+    "answerable": false,
+    "relevant_document_ids": [],
+    "relevant_evidence_ids": [],
+    "expected_answer": "Không có thông tin về lịch nghỉ Tết Nguyên đán.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q57",
+    "question": "Sinh viên năm hai muốn chuyển ngành từ Kỹ thuật Cơ khí sang ngành Trí tuệ nhân tạo cần nộp đơn ở đâu và GPA bao nhiêu?",
+    "category": "out_of_scope",
+    "language": "vi",
+    "answerable": false,
+    "relevant_document_ids": [],
+    "relevant_evidence_ids": [],
+    "expected_answer": "Không có quy định về thủ tục chuyển ngành học.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q58",
+    "question": "Chính sách miễn giảm học phí theo nghị định nhà nước dành cho sinh viên là con thương binh liệt sĩ được nộp vào tháng mấy?",
+    "category": "out_of_scope",
+    "language": "vi",
+    "answerable": false,
+    "relevant_document_ids": [],
+    "relevant_evidence_ids": [],
+    "expected_answer": "Không có thông tin về chính sách miễn giảm học phí đối tượng chính sách.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q59",
+    "question": "Số lượng chỗ ngồi và thực đơn cố định của nhà ăn căng-tin tầng trệt khu B gồm những gì?",
+    "category": "out_of_scope",
+    "language": "vi",
+    "answerable": false,
+    "relevant_document_ids": [],
+    "relevant_evidence_ids": [],
+    "expected_answer": "Không có thông tin về căng-tin trường.",
+    "split": "held_out"
+  },
+  {
+    "question_id": "Q60",
+    "question": "What is the minimum bank balance required by the German Embassy when MTTU students apply for a student visa?",
+    "category": "out_of_scope",
+    "language": "en",
+    "answerable": false,
+    "relevant_document_ids": [],
+    "relevant_evidence_ids": [],
+    "expected_answer": "The handbook does not specify German Embassy visa financial proof amounts.",
+    "split": "held_out"
+  }
+]

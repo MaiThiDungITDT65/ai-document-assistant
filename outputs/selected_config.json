@@ -1,0 +1,21 @@
+{
+  "selected_config_id": "Config D",
+  "chunk_size": 120,
+  "chunk_overlap": 30,
+  "num_chunks": 64,
+  "max_chunk_tokens": 122,
+  "top_k": 5,
+  "similarity_threshold": 0.35,
+  "selection_split": "dev",
+  "selection_rationale": "Chọn Config D (chunk_size=120, chunk_overlap=30) dựa trên tập development theo thứ tự ưu tiên: Recall@5=0.9118, MRR@5=0.8039, Recall@3=0.9118, độ trễ trung bình=23.00 ms. Ngưỡng tương đồng 0.35 được chọn từ dev với tỷ lệ chấp nhận câu trả lời được 100.00% và tỷ lệ từ chối ngoài phạm vi 0.00%.",
+  "dev_metrics": {
+    "recall_at_1": 0.6764705882352942,
+    "recall_at_3": 0.9117647058823529,
+    "recall_at_5": 0.9117647058823529,
+    "mrr": 0.803921568627451,
+    "mean_latency_ms": 22.995484999955806,
+    "median_latency_ms": 22.987649999777204,
+    "answerable_acceptance_rate": 1.0,
+    "oos_rejection_rate": 0.0
+  }
+}

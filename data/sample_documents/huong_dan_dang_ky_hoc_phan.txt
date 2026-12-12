@@ -1,0 +1,30 @@
+Tài liệu giả lập phục vụ mục đích minh họa và kiểm thử hệ thống.
+TRƯỜNG ĐẠI HỌC KỸ THUẬT MINH TRÍ (MTTU) — PHÒNG ĐÀO TẠO
+HƯỚNG DẪN ĐĂNG KÝ HỌC PHẦN VÀ QUẢN LÝ TÍN CHỈ
+
+1. Mục đích và hệ thống thực hiện
+Sinh viên thực hiện đăng ký học phần trực tuyến trên Cổng Đào tạo MTTU-Portal trước khi bắt đầu mỗi học kỳ. Tài khoản đăng nhập được bảo mật bằng xác thực hai lớp và sinh viên chịu trách nhiệm hoàn toàn đối với lịch học đã xác nhận cuối cùng.
+
+2. Ba đợt đăng ký học phần trong mỗi học kỳ chính
+Quy trình đăng ký mỗi học kỳ chính được chia thành ba đợt rõ ràng:
+- Đợt 1 (Ưu tiên): Dành cho sinh viên năm cuối dự kiến tốt nghiệp trong năm học và sinh viên tham gia chương trình trao đổi học thuật.
+- Đợt 2 (Đại trà): Mở theo từng khóa tuyển sinh và ngành đào tạo để sinh viên đăng ký các học phần theo kế hoạch học tập chuẩn.
+- Đợt 3 (Điều chỉnh và rút học phần): Diễn ra trong 2 tuần đầu tiên của học kỳ để sinh viên đổi nhóm lớp, đăng ký bổ sung lớp còn chỗ hoặc rút học phần.
+
+3. Hạn mức số tín chỉ đăng ký
+Trong mỗi học kỳ chính, sinh viên hệ đại học bình thường phải đăng ký tối thiểu 14 tín chỉ và tối đa 24 tín chỉ (không tính học phần Giáo dục thể chất và Giáo dục quốc phòng).
+Sinh viên đang bị cảnh báo học vụ ở mức 1 hoặc mức 2 chỉ được phép đăng ký tối đa 14 tín chỉ trong học kỳ kế tiếp để tập trung cải thiện điểm số.
+Đối với học kỳ hè, sinh viên được đăng ký tối đa 8 tín chỉ nhằm học vượt hoặc học cải thiện điểm.
+
+4. Điều kiện tiên quyết và sĩ số mở lớp
+Hệ thống MTTU-Portal tự động kiểm tra học phần tiên quyết và học phần học trước ngay tại bước chọn lớp; sinh viên chưa đạt điểm tối thiểu D trở lên ở môn tiên quyết sẽ không thể đăng ký môn kế tiếp.
+Một lớp học phần lý thuyết chỉ được mở chính thức khi có tối thiểu 20 sinh viên đăng ký hợp lệ sau Đợt 2. Riêng các học phần chuyên ngành hẹp năm thứ tư, ngưỡng sĩ số tối thiểu để mở lớp là 12 sinh viên; lớp không đủ sĩ số sẽ bị hủy và thông báo trước Đợt 3.
+
+5. Quy định rút học phần và điểm W
+Sinh viên rút học phần trong 2 tuần đầu của học kỳ (Đợt 3) sẽ không bị ghi nhận kết quả vào bảng điểm và được hoàn lại 100% học phí của học phần đã rút.
+Từ đầu tuần thứ 3 đến hết tuần thứ 4 của học kỳ, sinh viên vẫn có thể gửi đơn xin rút học phần trên cổng đào tạo, nhưng không được hoàn lại học phí và học phần được ghi nhận điểm W (Rút học phần, không tính vào điểm trung bình tích lũy GPA).
+Sau tuần thứ 4 của học kỳ, sinh viên không được phép rút học phần; nếu tự ý bỏ học sẽ nhận điểm F.
+
+6. Thời hạn đóng học phí và xử lý trễ hạn
+Sau khi kết thúc Đợt 3, phòng Tài chính phát hành thông báo học phí chính thức; sinh viên phải hoàn tất thanh toán học phí chậm nhất trong vòng 10 ngày làm việc kể từ ngày chốt danh sách đăng ký.
+Trường hợp nộp học phí trễ quá 10 ngày làm việc nhưng trong vòng 30 ngày sẽ bị tính phí chậm nộp 2% mỗi tháng trên số dư còn thiếu. Nếu quá 30 ngày chưa hoàn tất nghĩa vụ tài chính mà không có đơn gia hạn được duyệt, kết quả đăng ký học phần của học kỳ đó sẽ bị hủy bỏ.
