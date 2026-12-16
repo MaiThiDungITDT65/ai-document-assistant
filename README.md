@@ -2,13 +2,57 @@
 
 Trợ lý hỏi đáp tài liệu thông minh ứng dụng Retrieval-Augmented Generation (RAG).
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.68-FF4B4B?logo=streamlit&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-IndexFlatIP-005571)
-![Sentence Transformers](https://img.shields.io/badge/Embeddings-MiniLM--L12--v2-2563EB)
-![Gemini API](https://img.shields.io/badge/LLM-Gemini%202.5%20Flash-1A73E8)
-
 > **English Summary:** **DocuMind AI** is a Vietnamese-first Retrieval-Augmented Generation (RAG) document assistant built with Python 3.12, Sentence Transformers (`paraphrase-multilingual-MiniLM-L12-v2`, CPU), FAISS (`IndexFlatIP`), Google Gemini (`gemini-2.5-flash` via `google-genai`), and Streamlit. It processes PDF, DOCX, and TXT files with Vietnamese Unicode NFC normalization, tokenizer-aware chunking (`120` tokens / `30` overlap), verifiable `[S1]`–`[Sn]` source citations, bounded session history, and a full retrieval-only fallback when Gemini is unavailable. On an annotated synthetic held-out benchmark (`40` questions across `6` fictional academic documents, `33` answerable + `7` out-of-scope), semantic retrieval achieved **93.94% Recall@5** and **0.7753 MRR@5** (`+12.12` percentage points Recall@5 over a `TF-IDF` baseline at `81.82%`), with documented retrieval-stage out-of-scope limitations (`0%` rejection at cosine threshold `0.35`) transparently presented in the evaluation dashboard.
+
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-2.5%20Flash-1A73E8?logo=googlegemini&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-IndexFlatIP-005571)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-MiniLM--L12--v2-FFD21E?logo=huggingface&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.68-FF4B4B?logo=streamlit&logoColor=white)
+
+---
+
+## Tech Stack — Công nghệ sử dụng
+
+| Nhóm công nghệ | Công nghệ sử dụng |
+| :--- | :--- |
+| **Ngôn ngữ lập trình** | Python (`3.12`) |
+| **AI tạo sinh (Generative AI)** | Gemini 2.5 Flash, Google Gen AI SDK (`google-genai`) |
+| **Kiến trúc AI** | Retrieval-Augmented Generation (RAG) |
+| **Mô hình Embedding** | `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` |
+| **NLP & Embedding** | Sentence Transformers, Hugging Face |
+| **Tìm kiếm Vector** | FAISS (`faiss-cpu`, `IndexFlatIP`), Cosine Similarity |
+| **Xử lý tài liệu** | PyMuPDF (`pymupdf`), `python-docx` |
+| **Đánh giá truy xuất** | Scikit-learn, TF-IDF, Recall@k, MRR |
+| **Phân tích dữ liệu** | NumPy, Pandas |
+| **Trực quan hóa** | Plotly |
+| **Ứng dụng Web** | Streamlit |
+| **Kiểm thử** | Pytest |
+
+---
+
+## Mục lục
+
+1. [Giới thiệu dự án](#1-giới-thiệu-dự-án)
+2. [Mục tiêu và bài toán](#2-mục-tiêu-và-bài-toán)
+3. [Tính năng chính](#3-tính-năng-chính)
+4. [Kiến trúc hệ thống](#4-kiến-trúc-hệ-thống)
+5. [Quy trình xử lý tài liệu](#5-quy-trình-xử-lý-tài-liệu)
+6. [Embedding và truy xuất ngữ nghĩa](#6-embedding-và-truy-xuất-ngữ-nghĩa)
+7. [Sinh câu trả lời và trích dẫn nguồn](#7-sinh-câu-trả-lời-và-trích-dẫn-nguồn)
+8. [Bộ tài liệu mẫu và benchmark](#8-bộ-tài-liệu-mẫu-và-benchmark)
+9. [Phương pháp đánh giá](#9-phương-pháp-đánh-giá)
+10. [Kết quả thực nghiệm](#10-kết-quả-thực-nghiệm)
+11. [Hình ảnh giao diện](#11-hình-ảnh-giao-diện)
+12. [Cấu trúc thư mục](#12-cấu-trúc-thư-mục)
+13. [Hướng dẫn cài đặt](#13-hướng-dẫn-cài-đặt)
+14. [Cấu hình Gemini API](#14-cấu-hình-gemini-api)
+15. [Hướng dẫn sử dụng](#15-hướng-dẫn-sử-dụng)
+16. [Hướng dẫn chạy đánh giá](#16-hướng-dẫn-chạy-đánh-giá)
+17. [Hướng dẫn chạy kiểm thử](#17-hướng-dẫn-chạy-kiểm-thử)
+18. [Bảo mật và quyền riêng tư](#18-bảo-mật-và-quyền-riêng-tư)
+19. [Hạn chế và hướng phát triển](#19-hạn-chế-và-hướng-phát-triển)
+20. [Thông tin tác giả](#20-thông-tin-tác-giả)
 
 ---
 
@@ -74,22 +118,7 @@ flowchart TD
 
 ---
 
-## 5. Công nghệ sử dụng
-
-| Thành phần | Công nghệ / Thư viện | Vai trò trong hệ thống |
-|---|---|---|
-| Ngôn ngữ & Môi trường | Python `3.12.10` | Nền tảng thực thi ứng dụng (Windows 64-bit) |
-| Giao diện Web | Streamlit `1.68.0`, Plotly `7.2.0` | Ứng dụng 4 trang tiếng Việt và biểu đồ tương tác |
-| Xử lý tài liệu | PyMuPDF `2.2` (`pymupdf`), python-docx `1.2.0` | Trích xuất văn bản & vị trí nguồn PDF, DOCX, TXT |
-| Embedding cục bộ | `sentence-transformers` (`6.3.0`), `paraphrase-multilingual-MiniLM-L12-v2` | Sinh vector `384` chiều đa ngôn ngữ trên CPU |
-| Chỉ mục vector | `faiss-cpu` (`1.16.1`, `IndexFlatIP`) | Tìm kiếm độ tương đồng cosine chính xác trong RAM |
-| Mô hình ngôn ngữ | Google `google-genai` (`3.9.0`), `gemini-2.5-flash` | Sinh câu trả lời bám sát ngữ cảnh có trích dẫn nguồn |
-| Baseline & Đánh giá | `scikit-learn` (`1.10.0`), `pandas` (`3.1.2`), `numpy` (`2.5.5`) | Baseline `TF-IDF` char n-gram và tính toán metric |
-| Kiểm thử & Cấu hình | `pytest` (`9.2.0`), `python-dotenv` (`1.2.4`) | Kiểm thử tự động hóa và nạp cấu hình `.env` |
-
----
-
-## 6. Quy trình xử lý tài liệu
+## 5. Quy trình xử lý tài liệu
 
 1. **Kiểm tra đầu vào & trích xuất (`src/document_loader.py`):**
    - Kiểm tra phần mở rộng hợp lệ (`.pdf`, `.docx`, `.txt`), giới hạn dung lượng mặc định `20 MB/file` và tối đa `25` tài liệu/phiên.
@@ -104,7 +133,7 @@ flowchart TD
 
 ---
 
-## 7. Embedding và truy xuất ngữ nghĩa
+## 6. Embedding và truy xuất ngữ nghĩa
 
 - **Dịch vụ Embedding (`src/embeddings.py`):** Tải một lần và tái sử dụng mô hình `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` trên `cpu`, sinh mảng NumPy `float32` liên tục trong bộ nhớ (`contiguous`), chuẩn hóa vector `L2` (`384` chiều, `batch_size = 32`). Mặc định đọc từ cache cục bộ (`local_files_only=True`) để không phụ thuộc mạng khi chạy ứng dụng.
 - **Vector Store (`src/vector_store.py`):** Sử dụng `FAISS IndexFlatIP` trên các vector đã chuẩn hóa L2 (tích vô hướng tương đương cosine similarity). Khi xóa tài liệu, chỉ mục được tái lập nguyên tử (atomic rebuild) nhằm giữ đồng bộ tuyệt đối giữa số vector và metadata nguồn; mỗi phiên người dùng giữ một `FaissVectorStore` độc lập trong RAM.
@@ -113,7 +142,7 @@ flowchart TD
 
 ---
 
-## 8. Sinh câu trả lời và trích dẫn nguồn
+## 7. Sinh câu trả lời và trích dẫn nguồn
 
 - **Gemini Client (`src/llm_client.py`):** Sử dụng SDK chính thức `google-genai`, thiết lập timeout HTTP theo mili-giây, giới hạn `max_output_tokens = 1024`, chỉ retry giới hạn với lỗi tạm thời (không retry lỗi API key sai), và không bao giờ in/lộ `GEMINI_API_KEY` trong log hay thông báo lỗi.
 - **RAG Pipeline (`src/rag_pipeline.py`):**
@@ -124,7 +153,7 @@ flowchart TD
 
 ---
 
-## 9. Bộ tài liệu mẫu và benchmark
+## 8. Bộ tài liệu mẫu và benchmark
 
 Hệ thống đi kèm bộ dữ liệu học thuật giả lập (**Trường Đại học Kỹ thuật Minh Trí — MTTU**) tại `data/sample_documents/` với nhãn minh họa rõ ràng (không đại diện cho quy chế chính thức của bất kỳ trường thực tế nào):
 
@@ -145,7 +174,7 @@ Hệ thống đi kèm bộ dữ liệu học thuật giả lập (**Trường Đ
 
 ---
 
-## 10. Phương pháp đánh giá
+## 9. Phương pháp đánh giá
 
 - **Độ đo chất lượng xếp hạng (Evidence-level):**
   - `Recall@k` (`k = 1, 3, 5`): Số bằng chứng gốc duy nhất (đã khử trùng lặp `evidence_id`) tìm được trong `k` chunk đầu chia cho tổng số bằng chứng cần thiết của câu hỏi, tính trung bình macro trên các câu trả lời được (hỗ trợ điểm thành phần với câu hỏi `multi_evidence`).
@@ -157,7 +186,7 @@ Hệ thống đi kèm bộ dữ liệu học thuật giả lập (**Trường Đ
 
 ---
 
-## 11. Kết quả thực nghiệm
+## 10. Kết quả thực nghiệm
 
 > **Phạm vi dữ liệu thực nghiệm:** Các số liệu dưới đây được trích nguyên trạng từ `outputs/evaluation_summary.json`, `outputs/configuration_comparison.csv`, `outputs/category_metrics.csv` và `outputs/threshold_analysis.csv` trên **bộ benchmark giả lập, tổng hợp quy mô nhỏ (`6` tài liệu, `60` câu hỏi)**.
 
@@ -214,7 +243,7 @@ Hệ thống đi kèm bộ dữ liệu học thuật giả lập (**Trường Đ
 
 ---
 
-## 12. Hình ảnh giao diện
+## 11. Hình ảnh giao diện
 
 | Thư viện tài liệu | Hỏi đáp AI |
 |---|---|
@@ -228,7 +257,7 @@ Hệ thống đi kèm bộ dữ liệu học thuật giả lập (**Trường Đ
 
 ---
 
-## 13. Cấu trúc thư mục
+## 12. Cấu trúc thư mục
 
 ```text
 ai-document-assistant/
@@ -275,7 +304,7 @@ ai-document-assistant/
 
 ---
 
-## 14. Hướng dẫn cài đặt
+## 13. Hướng dẫn cài đặt
 
 Yêu cầu hệ thống: **Windows 10/11 (64-bit)**, **Python 3.12**, tối thiểu ~2 GB dung lượng trống cho môi trường ảo và trọng số mô hình embedding.
 
@@ -315,7 +344,7 @@ Vì `EmbeddingService` mặc định chạy với `local_files_only=True` để 
 
 ---
 
-## 15. Cấu hình Gemini API
+## 14. Cấu hình Gemini API
 
 Gemini API key là **tùy chọn**. Nếu chưa có API key, ứng dụng vẫn khởi chạy đầy đủ ở **Chế độ chỉ truy xuất (Retrieval-Only)**, trang *Truy xuất ngữ nghĩa* và trang *Đánh giá hệ thống*.
 
@@ -334,7 +363,7 @@ GEMINI_MODEL=gemini-2.5-flash
 
 ---
 
-## 16. Hướng dẫn sử dụng
+## 15. Hướng dẫn sử dụng
 
 Khởi chạy ứng dụng Streamlit bằng PowerShell:
 
@@ -351,7 +380,7 @@ Trình duyệt sẽ mở tại `http://localhost:8501` với 4 trang:
 
 ---
 
-## 17. Hướng dẫn chạy đánh giá
+## 16. Hướng dẫn chạy đánh giá
 
 Chạy lại toàn bộ thực nghiệm truy xuất trên tập Development (`20` câu) và Held-out (`40` câu) mà không cần Gemini API key:
 
@@ -370,7 +399,7 @@ Kết quả được ghi ra:
 
 ---
 
-## 18. Hướng dẫn chạy kiểm thử
+## 17. Hướng dẫn chạy kiểm thử
 
 Toàn bộ kiểm thử tự động sử dụng mock cho Gemini API và không tiêu tốn quota trực tuyến:
 
@@ -382,7 +411,7 @@ Bộ kiểm thử xác minh đọc PDF/DOCX/TXT, tách đoạn theo tokenizer, d
 
 ---
 
-## 19. Bảo mật và quyền riêng tư
+## 18. Bảo mật và quyền riêng tư
 
 - **Bảo vệ thông tin xác thực:** `GEMINI_API_KEY` được nạp từ `.env` cục bộ; tệp `.env`, `.streamlit/secrets.toml` và `.venv/` đều đã được liệt kê trong `.gitignore`. Lỗi hiển thị cho người dùng đã được lọc/ẩn thông tin nhạy cảm và không xuất stack trace thô.
 - **Cô lập dữ liệu phiên làm việc:** Tài liệu tải lên, chỉ mục FAISS và lịch sử hội thoại được lưu trong RAM theo từng phiên `st.session_state`, không lưu vĩnh viễn ra ổ đĩa theo mặc định và không dùng `pickle`.
@@ -391,7 +420,7 @@ Bộ kiểm thử xác minh đọc PDF/DOCX/TXT, tách đoạn theo tokenizer, d
 
 ---
 
-## 20. Hạn chế và hướng phát triển
+## 19. Hạn chế và hướng phát triển
 
 ### Hạn chế hiện tại
 1. **Chưa hỗ trợ OCR:** Tài liệu PDF dạng ảnh quét (scanned PDF) sẽ bị từ chối và báo cần OCR.
@@ -414,7 +443,7 @@ Bộ kiểm thử xác minh đọc PDF/DOCX/TXT, tách đoạn theo tokenizer, d
 
 ---
 
-## 21. Thông tin tác giả
+## 20. Thông tin tác giả
 
 - **Tác giả:** Mai Thi Dung
 - **GitHub:** [https://github.com/MaiThiDungITDT65](https://github.com/MaiThiDungITDT65)
